@@ -1,1 +1,1 @@
-# Testing-Granite-4-on-Colab
+# Testing IBM Granite 4 LLM on Colab
